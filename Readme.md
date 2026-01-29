@@ -1,8 +1,8 @@
-YouTube Video Downloader with GUI (Python)
+###YouTube Video Downloader with GUI (Python)
 
 A desktop-based YouTube video downloader application built using Python and Tkinter. The application provides an elegant graphical user interface that allows users to download high-quality YouTube videos, select custom download locations, track real-time progress, and automatically merge audio and video using FFmpeg for seamless MP4 playback.
 
-Features:
+##Features:
 
 Simple and elegant Tkinter-based GUI
 
@@ -32,7 +32,7 @@ FFmpeg (Media processing & merging)
 
 Multithreading (for responsive UI)
 
-Prerequisites:
+##Prerequisites:
 
 Before running the application, make sure you have:
 
@@ -48,13 +48,13 @@ pip install -U yt-dlp
 Verify FFmpeg
 ffmpeg -version
 
-How to Run:
+##How to Run:
 
 Clone or download this repository
 
 Open terminal in the project folder
 
-Run the application:
+##Run the application:
 
 python youtube_downloader.py
 
@@ -66,7 +66,7 @@ Click Start Download
 
 Track progress in the GUI
 
-How It Works:
+##How It Works:
 
 The user enters a YouTube video URL in the GUI
 
@@ -82,7 +82,7 @@ The progress bar updates in real time
 
 The final MP4 file is saved in the selected folder
 
-Known Limitations:
+##Known Limitations:
 
 Some videos may return HTTP 403 due to YouTube restrictions
 
@@ -90,8 +90,8 @@ Age-restricted, private, or region-blocked videos may not download
 
 Download reliability may vary based on YouTube policy changes
 
-Academic Use:
-This project was developed as part of a problem statement during academic learning to understand:
+##Academic Use:
+#This project was developed as part of a problem statement during academic learning to understand:
 
 Python desktop application development
 
@@ -103,12 +103,7 @@ Handling real-world HTTP and platform restrictions
 
 Building user-friendly tools for automation
 
-📸 Screenshots / Demo
-
-(Add screenshots of your GUI here)
-(Add demo video or LinkedIn/YouTube link here)
-
-🔮 Future Enhancements
+#Future Enhancements
 
 Quality selection (720p / 1080p / Best)
 
@@ -122,7 +117,7 @@ Packaging as a standalone .exe application
 
 Dark mode UI
 
-Author:
+##Author:
 Madheshwaran
 
 ###License:
